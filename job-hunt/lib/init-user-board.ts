@@ -24,7 +24,7 @@ export async function initializeUserBoard(userId: string){
 
         //Create a board 
         const board = await Board.create({
-            name,
+            name: "Job Hunt",
             userId,
             Columns: []
         });
